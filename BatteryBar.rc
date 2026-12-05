@@ -1,0 +1,16 @@
+1 ICON "BatteryBar.ico"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "Wireless peripheral battery strip"
+   VALUE "ProductName", "BatteryBar"
+   VALUE "ProductVersion", "1.1"
+  END
+ END
+END
