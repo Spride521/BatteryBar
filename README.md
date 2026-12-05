@@ -1,6 +1,6 @@
 # BatteryBar · Windows 外设电量条
 
-在主屏幕任务栏右侧查看蓝牙耳机、无线鼠标和键盘的电量。透明背景，单文件运行。悬停查看设备全名、读数来源和时间，右键可刷新、隐藏无读数的设备或退出。
+在主屏幕任务栏右侧查看蓝牙耳机、无线鼠标和键盘的电量。透明背景，单文件运行。暖橙表示低电量，薄荷绿和闪电表示充电，虚线和小钟表示历史读数。悬停在一个设备上可查看全名、读数来源和状态；右键可刷新、隐藏无读数的设备或退出。
 
 ## 运行与构建
 
@@ -35,6 +35,8 @@ G2 如需在切回 2.4G 后查看历史值，先插入接收器，再通过蓝�
 ## 源码与协议参考
 
 `BatteryBar.cpp` 负责任务栏、设置和历史读数；`readings.hpp` 负责设备枚举、蓝牙和 HID 查询。迈从的不同代际、ATK 键盘和 Windows 蓝牙分别使用对应的协议。相关资料见 [迈从协议记录](https://github.com/HifumiDaisuki01/MchoseBatteryTray)、[新款迈从鼠标协议](https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/01cc08f688ba1d47e506390b40caae3fba3f3d45/src/drivers/mchose_modern.rs)、[ATK 键盘查询](https://github.com/yixing233/logi-tray)、[BatteryDock](https://github.com/703488625/battery-dock) 和 [Windows 蓝牙 API](https://learn.microsoft.com/windows/win32/api/bluetoothleapis/)。
+
+界面设计参考「透镜」的克制用光与「点阵」的状态用色。见 [一次曝光 · 开源设计系统](https://github.com/ruiqichenbiec/design-systems)。
 
 ## 许可证
 
